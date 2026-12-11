@@ -8,6 +8,7 @@ A tweaked version of **Somnus · Hanami** by [mako-code](https://github.com/mako
 - Pinker falling petals
 - Compact input box
 - Standard model selector layout, with solid popups
+- Clean sidebar header: no "T3 Code" wordmark, back/forward arrows or "Nightly" badge
 
 ## Install
 
