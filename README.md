@@ -16,3 +16,9 @@ A tweaked version of **Somnus · Hanami** by [mako-code](https://github.com/mako
 ```
 
 This switches to the theme right away. Use light mode for the look described above.
+
+## Wallpaper
+
+A matching 4K desktop wallpaper.
+
+![Hanami wallpaper](hanami-wallpaper.png)
