@@ -12,6 +12,14 @@ To activate Kasumi from the repository directory, run
 ~/.t3/bin/t3 theme set hanami-kasumi.json
 ```
 
+## Kasumi Grid
+
+[Kasumi Grid](kasumi-grid.json) is Hanami Kasumi with the blossoms replaced by small animated grids in the side margins. With Reduce Motion on, the grids stay still. [make_kasumi_grid.py](make_kasumi_grid.py) builds it.
+
+## Hanami Yozakura
+
+[Hanami Yozakura](hanami-yozakura.json) is Hanami with calmer motion and a softer glow.
+
 ## Original Hanami changes
 
 - Lighter pink backgrounds in light mode
