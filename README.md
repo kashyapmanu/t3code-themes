@@ -7,6 +7,7 @@ All my themes for [T3 Code](https://github.com/pingdotgg/t3code) in one place. E
 | Theme | File | What it looks like |
 | --- | --- | --- |
 | **Kasumi Grid** | [`hanami/kasumi-grid.json`](hanami/kasumi-grid.json) | Hanami Kasumi with small animated grids in the side margins and pink and violet light behind them |
+| **Coach** | [`coach/coach.json`](coach/coach.json) | Kasumi Grid in blue and orange: blue is the main colour, orange marks what is happening now ([preview](coach/coach-preview.png)) |
 | **Hanami Kasumi** | [`hanami/hanami-kasumi.json`](hanami/hanami-kasumi.json) | Pink, with animated cherry blossoms, a compact chat box and higher-contrast switches |
 | **Hanami Yozakura** | [`hanami/hanami-yozakura.json`](hanami/hanami-yozakura.json) | Hanami with calmer motion and a softer glow |
 | **Hanami** | [`hanami/hanami.json`](hanami/hanami.json) | Pink, with falling petals and a compact chat box |
@@ -37,4 +38,4 @@ python3 hanami/make_kasumi_grid.py hanami/kasumi-grid.json
 
 ## Credits and license
 
-MIT. Everything in `hanami/` is based on **Somnus · Hanami** by [mako-code](https://github.com/mako-code/t3code-themes) and keeps that project's [license](hanami/LICENSE). The rest is under [`LICENSE`](LICENSE).
+MIT. Everything in `hanami/` and `coach/` is based on **Somnus · Hanami** by [mako-code](https://github.com/mako-code/t3code-themes) and keeps that project's [license](hanami/LICENSE). The rest is under [`LICENSE`](LICENSE).
