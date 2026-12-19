@@ -7,6 +7,7 @@ All my themes for [T3 Code](https://github.com/pingdotgg/t3code) in one place. E
 | Theme | File | What it looks like |
 | --- | --- | --- |
 | **Kasumi Grid** | [`hanami/kasumi-grid.json`](hanami/kasumi-grid.json) | Hanami Kasumi with small animated grids in the side margins and pink and violet light behind them |
+| **Chai · Connecting People** | [Theme](chai/chai.json) · [Wallpaper](chai/chai.png) | Two glasses of chai meet over a pixel-art sunset with drifting steam and twinkling stars |
 | **Coach** | [`coach/coach.json`](coach/coach.json) | Kasumi Grid in blue and orange: blue is the main colour, orange marks what is happening now ([preview](coach/coach-preview.png)) |
 | **Hanami Kasumi** | [`hanami/hanami-kasumi.json`](hanami/hanami-kasumi.json) | Pink, with animated cherry blossoms, a compact chat box and higher-contrast switches |
 | **Hanami Yozakura** | [`hanami/hanami-yozakura.json`](hanami/hanami-yozakura.json) | Hanami with calmer motion and a softer glow |
@@ -27,6 +28,14 @@ Clone this repository, then run this from its folder with the theme you want:
 ```
 
 That adds the theme and switches to it.
+
+For Chai, copy the wallpaper alongside the installed theme so T3 Code can find it. On macOS with the default themes folder, run
+
+```sh
+mkdir -p ~/.t3/userdata/themes
+cp chai/chai.png ~/.t3/userdata/themes/
+~/.t3/bin/t3 theme set chai/chai.json
+```
 
 ## Changing Kasumi Grid
 
