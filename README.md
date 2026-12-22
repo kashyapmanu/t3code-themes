@@ -8,6 +8,7 @@ All my themes for [T3 Code](https://github.com/pingdotgg/t3code) in one place. E
 | --- | --- | --- |
 | **Kasumi Grid** | [`hanami/kasumi-grid.json`](hanami/kasumi-grid.json) | Hanami Kasumi with small animated grids in the side margins and pink and violet light behind them |
 | **Chai · Connecting People** | [Theme](chai/chai.json) · [Wallpaper](chai/chai.png) | Two steaming glasses frame a continuous reading column. The sunset fades in split view. Includes a compact composer. |
+| **Coach Blocks** | [`coach/coach-blocks.json`](coach/coach-blocks.json) | Coach with solid rounded blocks in two corners and calmer colours: grey controls, blue messages and Send, orange for live work, yellow warnings ([preview](coach/coach-blocks-preview.png)) |
 | **Coach** | [`coach/coach.json`](coach/coach.json) | Kasumi Grid in blue and orange: blue is the main colour, orange marks what is happening now ([preview](coach/coach-preview.png)) |
 | **Hanami Kasumi** | [`hanami/hanami-kasumi.json`](hanami/hanami-kasumi.json) | Pink, with animated cherry blossoms, a compact chat box and higher-contrast switches |
 | **Hanami Yozakura** | [`hanami/hanami-yozakura.json`](hanami/hanami-yozakura.json) | Hanami with calmer motion and a softer glow |
